@@ -11,8 +11,8 @@ zirconium-based metal–organic frameworks (MOFs).
 - **Molecular simulation:** grand canonical Monte Carlo (GCMC) in the μVT ensemble with
   UFF4MOF-II parameters; adsorption isotherms; objective equilibration detection (MSER,
   Geweke diagnostic) and autocorrelation-corrected statistical uncertainties.
-- **Electronic-structure methods:** GFN1-xTB tight-binding geometry optimisation;
-  dispersion-corrected periodic DFT (PBE-D3(BJ)/TZP, BAND) and cluster-model DFT (ADF);
+- **Electronic-structure methods:** GFN1-xTB tight-binding geometry optimisation, guest
+  placement and rotational potential-energy scans; dispersion-corrected periodic DFT (PBE-D3(BJ)/TZP, BAND) and cluster-model DFT (ADF);
   force-field energy decomposition; nudged elastic band; molecular dynamics.
 - **High-performance computing:** design and management of calculation campaigns of more
   than 500 jobs on SLURM clusters, with reproducible job arrays and structured archiving.
@@ -27,8 +27,8 @@ Amsterdam Modeling Suite (GCMC, DFTB, BAND, ADF) · Gaussian · Python · SLURM 
 
 ### Repositories
 - [**ams-hpc-workflow-templates**](https://github.com/deep-thumar29/ams-hpc-workflow-templates):
-  input templates and utilities for a multiscale GCMC → GFN1-xTB → periodic-DFT adsorption
-  workflow on HPC clusters.
+  input templates and utilities for a multiscale adsorption workflow on HPC clusters:
+  GFN1-xTB structure preparation → GCMC → GFN1-xTB relaxation → periodic DFT.
 
 ### Education and experience
 - MRes Pharmaceutical and Medicinal Science, Nottingham Trent University (2026–2027)
